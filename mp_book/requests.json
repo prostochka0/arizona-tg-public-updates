@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "msg": "Куратор Event",
+      "nick": "Michael_Heiliger",
+      "status": "approved",
+      "id": "r_1796914938_5106",
+      "at": 1796914938
+    },
+    {
+      "msg": "",
+      "id": "r_1796915167_1463",
+      "status": "approved",
+      "nick": "Michael_Heiliger",
+      "at": 1796915167,
+      "resolved_at": 1796915172
+    }
+  ]
+}
